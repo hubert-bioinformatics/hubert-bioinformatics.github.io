@@ -261,7 +261,12 @@
     "pmid:43096658": "2026-11-27",
     "pmid:43095778": "2026-11-27",
     "pmid:43097476": "2026-11-27",
-    "doi:10.1038/s41586-026-11275-z": "2026-11-27"
+    "doi:10.1038/s41586-026-11275-z": "2026-11-27",
+    "doi:10.64898/2026.11.26.769538": "2026-11-30",
+    "pmid:43097524": "2026-11-30",
+    "doi:10.64898/2026.11.25.768677": "2026-11-30",
+    "doi:10.1038/s41586-026-11345-2": "2026-11-30",
+    "pmid:43074114": "2026-11-30"
   },
   "titles": {
     "a systematic evaluation of the sources of non uniform coverage in rna seq and limitations of current practices": "2026-07-30",
@@ -525,6 +530,11 @@
     "spamo spatial multi omics integration via dual graph encoding and neighborhood constrained cross modal fusion": "2026-11-27",
     "the molecular phenotypes of null alleles in cells data resource": "2026-11-27",
     "snputils a high performance python library for genetic variation and population structure": "2026-11-27",
-    "single cell variant to enhancer to gene map for coronary artery disease": "2026-11-27"
+    "single cell variant to enhancer to gene map for coronary artery disease": "2026-11-27",
+    "a stratified benchmark reveals distinct short and long read performance gradients within difficult genomic regions": "2026-11-30",
+    "ar pheno augmented reconstruction of image derived phenotype from transcriptomic program for single cell multiomics": "2026-11-30",
+    "a multidimensional benchmark of bulk rna seq simulators for task specific evaluation of simulation fidelity": "2026-11-30",
+    "rare variant genetic architecture of height in over 1 4 million individuals": "2026-11-30",
+    "an exploratory baseline workflow for integrating alzheimer s disease gwas and entorhinal cortex expression data": "2026-11-30"
   }
 }
