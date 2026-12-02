@@ -266,7 +266,12 @@
     "pmid:43097524": "2026-11-30",
     "doi:10.64898/2026.11.25.768677": "2026-11-30",
     "doi:10.1038/s41586-026-11345-2": "2026-11-30",
-    "pmid:43074114": "2026-11-30"
+    "pmid:43074114": "2026-11-30",
+    "pmid:43113783": "2026-12-02",
+    "doi:10.64898/2026.12.01.770178": "2026-12-02",
+    "pmid:43122534": "2026-12-02",
+    "pmid:43108742": "2026-12-02",
+    "doi:10.1038/s41588-026-02846-x": "2026-12-02"
   },
   "titles": {
     "a systematic evaluation of the sources of non uniform coverage in rna seq and limitations of current practices": "2026-07-30",
@@ -535,6 +540,11 @@
     "ar pheno augmented reconstruction of image derived phenotype from transcriptomic program for single cell multiomics": "2026-11-30",
     "a multidimensional benchmark of bulk rna seq simulators for task specific evaluation of simulation fidelity": "2026-11-30",
     "rare variant genetic architecture of height in over 1 4 million individuals": "2026-11-30",
-    "an exploratory baseline workflow for integrating alzheimer s disease gwas and entorhinal cortex expression data": "2026-11-30"
+    "an exploratory baseline workflow for integrating alzheimer s disease gwas and entorhinal cortex expression data": "2026-11-30",
+    "single cell full length nascent rna seq reveals allele isoform and strand dynamics": "2026-12-02",
+    "beyond identification counts benchmarking missingness quantitative reliability and biological inference across four dia proteomics pipelines": "2026-12-02",
+    "analysis of rna processing directly from spatial transcriptomics data reveals previously unknown regulation": "2026-12-02",
+    "methylotest a unified toolkit for reproducible multi platform dna methylation analysis": "2026-12-02",
+    "mapping whole tissue spatial multi omics at single cell resolution with step": "2026-12-02"
   }
 }
