@@ -271,7 +271,12 @@
     "doi:10.64898/2026.12.01.770178": "2026-12-02",
     "pmid:43122534": "2026-12-02",
     "pmid:43108742": "2026-12-02",
-    "doi:10.1038/s41588-026-02846-x": "2026-12-02"
+    "doi:10.1038/s41588-026-02846-x": "2026-12-02",
+    "pmid:43130453": "2026-12-04",
+    "doi:10.1038/s41588-026-02836-z": "2026-12-04",
+    "pmid:43128208": "2026-12-04",
+    "pmid:43130383": "2026-12-04",
+    "pmid:43119894": "2026-12-04"
   },
   "titles": {
     "a systematic evaluation of the sources of non uniform coverage in rna seq and limitations of current practices": "2026-07-30",
@@ -545,6 +550,11 @@
     "beyond identification counts benchmarking missingness quantitative reliability and biological inference across four dia proteomics pipelines": "2026-12-02",
     "analysis of rna processing directly from spatial transcriptomics data reveals previously unknown regulation": "2026-12-02",
     "methylotest a unified toolkit for reproducible multi platform dna methylation analysis": "2026-12-02",
-    "mapping whole tissue spatial multi omics at single cell resolution with step": "2026-12-02"
+    "mapping whole tissue spatial multi omics at single cell resolution with step": "2026-12-02",
+    "comprehensive assessment of seven hi c based scaffolding tools on complex eukaryotic genomes": "2026-12-04",
+    "multi omics analysis of human bone marrow across fetal and adult stages informs strategies for in vitro b lymphopoiesis": "2026-12-04",
+    "multimodal data integration stratifies gastric cancer and highlights mertk macrophages as a potential therapeutic target": "2026-12-04",
+    "whole genome sequencing identifies cryptic phex variants in eight x linked hypophosphatemia patients with negative standard genetic testing": "2026-12-04",
+    "remag recovery of eukaryotic genomes from metagenomic data using non contrastive self supervised learning": "2026-12-04"
   }
 }
