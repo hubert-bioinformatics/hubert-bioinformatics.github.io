@@ -276,7 +276,12 @@
     "doi:10.1038/s41588-026-02836-z": "2026-12-04",
     "pmid:43128208": "2026-12-04",
     "pmid:43130383": "2026-12-04",
-    "pmid:43119894": "2026-12-04"
+    "pmid:43119894": "2026-12-04",
+    "doi:10.64898/2026.12.04.771166": "2026-12-07",
+    "url:https://www.genengnews.com/topics/cancer/ai-combines-histology-and-transcriptomics-to-uncover-hidden-tumor-features/": "2026-12-07",
+    "pmid:43138052": "2026-12-07",
+    "pmid:43140847": "2026-12-07",
+    "pmid:43144070": "2026-12-07"
   },
   "titles": {
     "a systematic evaluation of the sources of non uniform coverage in rna seq and limitations of current practices": "2026-07-30",
@@ -555,6 +560,11 @@
     "multi omics analysis of human bone marrow across fetal and adult stages informs strategies for in vitro b lymphopoiesis": "2026-12-04",
     "multimodal data integration stratifies gastric cancer and highlights mertk macrophages as a potential therapeutic target": "2026-12-04",
     "whole genome sequencing identifies cryptic phex variants in eight x linked hypophosphatemia patients with negative standard genetic testing": "2026-12-04",
-    "remag recovery of eukaryotic genomes from metagenomic data using non contrastive self supervised learning": "2026-12-04"
+    "remag recovery of eukaryotic genomes from metagenomic data using non contrastive self supervised learning": "2026-12-04",
+    "nf core stampseq a nextflow pipeline for stamp analysis": "2026-12-07",
+    "ai combines histology and transcriptomics to uncover hidden tumor features": "2026-12-07",
+    "computational protocol for precise identification of microbial species in human genomic data using prism": "2026-12-07",
+    "omicsmind an ai agent guided multi omics machine learning platform": "2026-12-07",
+    "a prognostic ecotype of hepatocellular carcinoma defined by spatial proximity": "2026-12-07"
   }
 }
