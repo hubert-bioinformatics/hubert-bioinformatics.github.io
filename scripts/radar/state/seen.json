@@ -281,7 +281,12 @@
     "url:https://www.genengnews.com/topics/cancer/ai-combines-histology-and-transcriptomics-to-uncover-hidden-tumor-features/": "2026-12-07",
     "pmid:43138052": "2026-12-07",
     "pmid:43140847": "2026-12-07",
-    "pmid:43144070": "2026-12-07"
+    "pmid:43144070": "2026-12-07",
+    "pmid:43150550": "2026-12-09",
+    "doi:10.64898/2026.12.04.771453": "2026-12-09",
+    "pmid:43146391": "2026-12-09",
+    "pmid:43152757": "2026-12-09",
+    "pmid:43152426": "2026-12-09"
   },
   "titles": {
     "a systematic evaluation of the sources of non uniform coverage in rna seq and limitations of current practices": "2026-07-30",
@@ -565,6 +570,11 @@
     "ai combines histology and transcriptomics to uncover hidden tumor features": "2026-12-07",
     "computational protocol for precise identification of microbial species in human genomic data using prism": "2026-12-07",
     "omicsmind an ai agent guided multi omics machine learning platform": "2026-12-07",
-    "a prognostic ecotype of hepatocellular carcinoma defined by spatial proximity": "2026-12-07"
+    "a prognostic ecotype of hepatocellular carcinoma defined by spatial proximity": "2026-12-07",
+    "abct a cell type annotator for spatial single cell data based on anchor cells of marker genes": "2026-12-09",
+    "how much does cell state matter for regulatory genome segmentation a leak free benchmark with transcriptome weighted label baselines": "2026-12-09",
+    "incremental clinical value of single molecule nanopore sequencing in thalassemia testing a prospective multicenter study": "2026-12-09",
+    "integrated spatial analysis of atomic force microscopy and transcriptomics dissects biophysical properties of tumor ecosystems": "2026-12-09",
+    "rna sequencing enables genotyping and steroidogenic phenotyping of archival ffpe aldosterone producing adenomas": "2026-12-09"
   }
 }
