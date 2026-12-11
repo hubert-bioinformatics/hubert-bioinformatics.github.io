@@ -286,7 +286,12 @@
     "doi:10.64898/2026.12.04.771453": "2026-12-09",
     "pmid:43146391": "2026-12-09",
     "pmid:43152757": "2026-12-09",
-    "pmid:43152426": "2026-12-09"
+    "pmid:43152426": "2026-12-09",
+    "doi:10.1038/s41592-026-03366-6": "2026-12-11",
+    "pmid:43163241": "2026-12-11",
+    "pmid:43165347": "2026-12-11",
+    "pmid:43154026": "2026-12-11",
+    "pmid:43164633": "2026-12-11"
   },
   "titles": {
     "a systematic evaluation of the sources of non uniform coverage in rna seq and limitations of current practices": "2026-07-30",
@@ -575,6 +580,11 @@
     "how much does cell state matter for regulatory genome segmentation a leak free benchmark with transcriptome weighted label baselines": "2026-12-09",
     "incremental clinical value of single molecule nanopore sequencing in thalassemia testing a prospective multicenter study": "2026-12-09",
     "integrated spatial analysis of atomic force microscopy and transcriptomics dissects biophysical properties of tumor ecosystems": "2026-12-09",
-    "rna sequencing enables genotyping and steroidogenic phenotyping of archival ffpe aldosterone producing adenomas": "2026-12-09"
+    "rna sequencing enables genotyping and steroidogenic phenotyping of archival ffpe aldosterone producing adenomas": "2026-12-09",
+    "dissection of context dependent rna colocalization landscapes from subcellular spatial transcriptomics data": "2026-12-11",
+    "kite a scalable k mer based pipeline for transcriptomic analysis and biomarker discovery beyond annotation": "2026-12-11",
+    "rapid central nervous system tumor classification using centrifugal microfluidics and nanopore sequencing": "2026-12-11",
+    "practical workflow and clinical feasibility of mints based multigene testing using malignant pleural effusion from patients with lung cancer": "2026-12-11",
+    "benchmarking short read its2 and long read full length its sequencing reveals pipeline dependent biases in indoor fungal community profiling": "2026-12-11"
   }
 }
