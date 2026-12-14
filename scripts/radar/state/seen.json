@@ -291,7 +291,11 @@
     "pmid:43163241": "2026-12-11",
     "pmid:43165347": "2026-12-11",
     "pmid:43154026": "2026-12-11",
-    "pmid:43164633": "2026-12-11"
+    "pmid:43164633": "2026-12-11",
+    "doi:10.64898/2026.12.10.772854": "2026-12-14",
+    "pmid:43172482": "2026-12-14",
+    "pmid:43172223": "2026-12-14",
+    "pmid:43179185": "2026-12-14"
   },
   "titles": {
     "a systematic evaluation of the sources of non uniform coverage in rna seq and limitations of current practices": "2026-07-30",
@@ -585,6 +589,10 @@
     "kite a scalable k mer based pipeline for transcriptomic analysis and biomarker discovery beyond annotation": "2026-12-11",
     "rapid central nervous system tumor classification using centrifugal microfluidics and nanopore sequencing": "2026-12-11",
     "practical workflow and clinical feasibility of mints based multigene testing using malignant pleural effusion from patients with lung cancer": "2026-12-11",
-    "benchmarking short read its2 and long read full length its sequencing reveals pipeline dependent biases in indoor fungal community profiling": "2026-12-11"
+    "benchmarking short read its2 and long read full length its sequencing reveals pipeline dependent biases in indoor fungal community profiling": "2026-12-11",
+    "benchmarking computational methods for spatial multi omics integration": "2026-12-14",
+    "comparison of methods of hcv whole genome sequencing for molecular epidemiology and patient care": "2026-12-14",
+    "heimdall disentangling tokenizer design in single cell foundation models": "2026-12-14",
+    "panvariants best practice for pangenome based variant calling pipeline and framework": "2026-12-14"
   }
 }
