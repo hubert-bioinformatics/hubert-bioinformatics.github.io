@@ -295,7 +295,12 @@
     "doi:10.64898/2026.12.10.772854": "2026-12-14",
     "pmid:43172482": "2026-12-14",
     "pmid:43172223": "2026-12-14",
-    "pmid:43179185": "2026-12-14"
+    "pmid:43179185": "2026-12-14",
+    "doi:10.1038/s41588-026-02874-7": "2026-12-16",
+    "pmid:43192035": "2026-12-16",
+    "pmid:43192632": "2026-12-16",
+    "pmid:43156085": "2026-12-16",
+    "pmid:43191656": "2026-12-16"
   },
   "titles": {
     "a systematic evaluation of the sources of non uniform coverage in rna seq and limitations of current practices": "2026-07-30",
@@ -593,6 +598,11 @@
     "benchmarking computational methods for spatial multi omics integration": "2026-12-14",
     "comparison of methods of hcv whole genome sequencing for molecular epidemiology and patient care": "2026-12-14",
     "heimdall disentangling tokenizer design in single cell foundation models": "2026-12-14",
-    "panvariants best practice for pangenome based variant calling pipeline and framework": "2026-12-14"
+    "panvariants best practice for pangenome based variant calling pipeline and framework": "2026-12-14",
+    "genetic and functional analysis of unproductive splicing using leafcutter2": "2026-12-16",
+    "regsde comm neural stochastic differential equation based dynamic spatial accessibility modeling for spatial cell cell communication inference": "2026-12-16",
+    "from region of interest to region of decision a hidden variable in sampling dependent spatial biology": "2026-12-16",
+    "integrated single cell and spatial transcriptomics identifies app cd74 signaling as a candidate central mediator of podocyte macrophage communication in diabetic kidney disease": "2026-12-16",
+    "smart single molecule display platform for evolution of protein modifying enzymes proof of concept": "2026-12-16"
   }
 }
