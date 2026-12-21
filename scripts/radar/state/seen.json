@@ -300,7 +300,12 @@
     "pmid:43192035": "2026-12-16",
     "pmid:43192632": "2026-12-16",
     "pmid:43156085": "2026-12-16",
-    "pmid:43191656": "2026-12-16"
+    "pmid:43191656": "2026-12-16",
+    "pmid:43206566": "2026-12-21",
+    "pmid:43210862": "2026-12-21",
+    "doi:10.1038/s41586-026-11434-2": "2026-12-21",
+    "pmid:43209802": "2026-12-21",
+    "doi:10.1038/s41586-026-11430-6": "2026-12-21"
   },
   "titles": {
     "a systematic evaluation of the sources of non uniform coverage in rna seq and limitations of current practices": "2026-07-30",
@@ -603,6 +608,11 @@
     "regsde comm neural stochastic differential equation based dynamic spatial accessibility modeling for spatial cell cell communication inference": "2026-12-16",
     "from region of interest to region of decision a hidden variable in sampling dependent spatial biology": "2026-12-16",
     "integrated single cell and spatial transcriptomics identifies app cd74 signaling as a candidate central mediator of podocyte macrophage communication in diabetic kidney disease": "2026-12-16",
-    "smart single molecule display platform for evolution of protein modifying enzymes proof of concept": "2026-12-16"
+    "smart single molecule display platform for evolution of protein modifying enzymes proof of concept": "2026-12-16",
+    "longbench a bulk and single cell reference dataset for benchmarking long read rna sequencing": "2026-12-21",
+    "dynast seq enables transcriptome wide profiling of spatiotemporal dynamics of gene expression in tissues": "2026-12-21",
+    "spatial single cell transcriptome translatome co profiling in the ageing brain": "2026-12-21",
+    "defining sanger comparable variant frequency thresholds for hiv 1 drug resistance genotyping using illumina and oxford nanopore technologies sequencing": "2026-12-21",
+    "ecological determinants of disease and immunity in myelodysplastic syndromes": "2026-12-21"
   }
 }
