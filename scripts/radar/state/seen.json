@@ -305,7 +305,12 @@
     "pmid:43210862": "2026-12-21",
     "doi:10.1038/s41586-026-11434-2": "2026-12-21",
     "pmid:43209802": "2026-12-21",
-    "doi:10.1038/s41586-026-11430-6": "2026-12-21"
+    "doi:10.1038/s41586-026-11430-6": "2026-12-21",
+    "pmid:43224068": "2026-12-23",
+    "doi:10.1038/s41592-026-03322-4": "2026-12-23",
+    "pmid:43226442": "2026-12-23",
+    "url:https://www.genengnews.com/topics/omics/long-read-rna-sequencing-platforms-compared-in-new-benchmark/": "2026-12-23",
+    "pmid:43222430": "2026-12-23"
   },
   "titles": {
     "a systematic evaluation of the sources of non uniform coverage in rna seq and limitations of current practices": "2026-07-30",
@@ -613,6 +618,11 @@
     "dynast seq enables transcriptome wide profiling of spatiotemporal dynamics of gene expression in tissues": "2026-12-21",
     "spatial single cell transcriptome translatome co profiling in the ageing brain": "2026-12-21",
     "defining sanger comparable variant frequency thresholds for hiv 1 drug resistance genotyping using illumina and oxford nanopore technologies sequencing": "2026-12-21",
-    "ecological determinants of disease and immunity in myelodysplastic syndromes": "2026-12-21"
+    "ecological determinants of disease and immunity in myelodysplastic syndromes": "2026-12-21",
+    "systematic evaluation of super resolution methods in spatial transcriptomics": "2026-12-23",
+    "an agentic ai spatial molecular foundation model of the brain": "2026-12-23",
+    "sigma signature based identification of targeted cell types in scrna seq using gaussian mixture models": "2026-12-23",
+    "long read rna sequencing platforms compared in new benchmark": "2026-12-23",
+    "schlc exploring the compressibility of single cell foundation models with heterogeneous low rank compression": "2026-12-23"
   }
 }
