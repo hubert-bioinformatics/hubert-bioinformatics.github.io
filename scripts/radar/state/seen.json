@@ -310,7 +310,12 @@
     "doi:10.1038/s41592-026-03322-4": "2026-12-23",
     "pmid:43226442": "2026-12-23",
     "url:https://www.genengnews.com/topics/omics/long-read-rna-sequencing-platforms-compared-in-new-benchmark/": "2026-12-23",
-    "pmid:43222430": "2026-12-23"
+    "pmid:43222430": "2026-12-23",
+    "pmid:43235447": "2026-12-25",
+    "pmid:43240066": "2026-12-25",
+    "pmid:43231590": "2026-12-25",
+    "pmid:43227400": "2026-12-25",
+    "pmid:43237227": "2026-12-25"
   },
   "titles": {
     "a systematic evaluation of the sources of non uniform coverage in rna seq and limitations of current practices": "2026-07-30",
@@ -623,6 +628,11 @@
     "an agentic ai spatial molecular foundation model of the brain": "2026-12-23",
     "sigma signature based identification of targeted cell types in scrna seq using gaussian mixture models": "2026-12-23",
     "long read rna sequencing platforms compared in new benchmark": "2026-12-23",
-    "schlc exploring the compressibility of single cell foundation models with heterogeneous low rank compression": "2026-12-23"
+    "schlc exploring the compressibility of single cell foundation models with heterogeneous low rank compression": "2026-12-23",
+    "modkitopt accurate rna modification site calling from nanopore sequencing": "2026-12-25",
+    "cnnreg a convolutional neural network based regression framework for bulk rna seq deconvolution": "2026-12-25",
+    "protocol for a nanostring geomx analysis pipeline for differential expression and pathway analysis in pancreatic ductal adenocarcinoma": "2026-12-25",
+    "inferc inferring chromatin architecture and developmental potential using single cell chromatin accessibility": "2026-12-25",
+    "long read sequencing increases diagnostic yield for pediatric sensorineural hearing loss": "2026-12-25"
   }
 }
