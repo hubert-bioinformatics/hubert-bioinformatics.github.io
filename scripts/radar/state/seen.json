@@ -320,7 +320,12 @@
     "pmid:43234408": "2026-12-28",
     "pmid:43242352": "2026-12-28",
     "doi:10.64898/2026.12.24.26371433": "2026-12-28",
-    "pmid:43242748": "2026-12-28"
+    "pmid:43242748": "2026-12-28",
+    "pmid:43252589": "2026-12-30",
+    "pmid:43244483": "2026-12-30",
+    "doi:10.64898/2026.12.18.775207": "2026-12-30",
+    "pmid:43252397": "2026-12-30",
+    "pmid:43249416": "2026-12-30"
   },
   "titles": {
     "a systematic evaluation of the sources of non uniform coverage in rna seq and limitations of current practices": "2026-07-30",
@@ -643,6 +648,11 @@
     "long read sequencing resolves atad3a related disease and reveals under recognised structural variation": "2026-12-28",
     "outlier based functional omics in the diagnosis of rare movement disorders progress and opportunities": "2026-12-28",
     "a gnn pu framework with virtual knockout for small sample rare disease epigenomics": "2026-12-28",
-    "the portable microhaplotype object and tools": "2026-12-28"
+    "the portable microhaplotype object and tools": "2026-12-28",
+    "scusalt a unified structure and alignment aware framework for scrna seq to scatac seq label transfer": "2026-12-30",
+    "benchmarking nanopore direct rna sequencing tools for rna modification detection across species and chemistries": "2026-12-30",
+    "pyntegrate a scalable python framework for integrated rna seq chip seq and atac seq analysis": "2026-12-30",
+    "algorithms for high throughput fastq preprocessing on heterogeneous cpu gpu systems": "2026-12-30",
+    "variable performance of widely used bisulfite sequencing methods and read mapping software for dna methylation": "2026-12-30"
   }
 }
