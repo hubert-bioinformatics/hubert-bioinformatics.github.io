@@ -325,7 +325,12 @@
     "pmid:43244483": "2026-12-30",
     "doi:10.64898/2026.12.18.775207": "2026-12-30",
     "pmid:43252397": "2026-12-30",
-    "pmid:43249416": "2026-12-30"
+    "pmid:43249416": "2026-12-30",
+    "doi:10.64898/2026.12.30.777591": "2027-01-01",
+    "pmid:43257819": "2027-01-01",
+    "doi:10.64898/2026.12.30.777670": "2027-01-01",
+    "doi:10.64898/2026.12.30.777583": "2027-01-01",
+    "pmid:43258547": "2027-01-01"
   },
   "titles": {
     "a systematic evaluation of the sources of non uniform coverage in rna seq and limitations of current practices": "2026-07-30",
@@ -653,6 +658,11 @@
     "benchmarking nanopore direct rna sequencing tools for rna modification detection across species and chemistries": "2026-12-30",
     "pyntegrate a scalable python framework for integrated rna seq chip seq and atac seq analysis": "2026-12-30",
     "algorithms for high throughput fastq preprocessing on heterogeneous cpu gpu systems": "2026-12-30",
-    "variable performance of widely used bisulfite sequencing methods and read mapping software for dna methylation": "2026-12-30"
+    "variable performance of widely used bisulfite sequencing methods and read mapping software for dna methylation": "2026-12-30",
+    "how much is your proteomic classifier worth a controlled audit of data leakage in machine learning on clinical proteogenomics": "2027-01-01",
+    "spic spatial reconstruction of scrna seq data via cross modal manifold alignment": "2027-01-01",
+    "corespan persistence based selection of edge preserving co expression modules in single cell and spatial transcriptomes": "2027-01-01",
+    "virtual spatial transcriptomics from archived histology an out of domain proof of concept for a rare paediatric disease": "2027-01-01",
+    "spatially resolved blood brain barrier stability states across gliomas and brain metastases": "2027-01-01"
   }
 }
